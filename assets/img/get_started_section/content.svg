@@ -1,0 +1,44 @@
+<svg width="1552" height="420" viewBox="0 0 1552 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 210.38H540C592 210.38 592 150.78 592 0.380371" stroke="url(#paint0_linear_13_18)"/>
+<path d="M0 209.938H540C592 209.938 592 269.538 592 419.938" stroke="url(#paint1_linear_13_18)"/>
+<g filter="url(#filter0_f_13_18)">
+<line x1="100" y1="209.844" x2="160" y2="209.844" stroke="#D7FF0F" stroke-width="3"/>
+</g>
+<path d="M1552 210.38H1012C960 210.38 960 150.78 960 0.380371" stroke="url(#paint2_linear_13_18)"/>
+<path d="M1552 209.938H1012C960 209.938 960 269.538 960 419.938" stroke="url(#paint3_linear_13_18)"/>
+<g filter="url(#filter1_f_13_18)">
+<path d="M1309 210.366H1429" stroke="#D7FF0F" stroke-width="3"/>
+</g>
+<defs>
+<filter id="filter0_f_13_18" x="98" y="206.344" width="64" height="7" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="1" result="effect1_foregroundBlur_13_18"/>
+</filter>
+<filter id="filter1_f_13_18" x="1307" y="206.866" width="124" height="7" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="1" result="effect1_foregroundBlur_13_18"/>
+</filter>
+<linearGradient id="paint0_linear_13_18" x1="6.20969e+17" y1="6.38688" x2="6.20969e+17" y2="210.38" gradientUnits="userSpaceOnUse">
+<stop stop-color="#4F5B17"/>
+<stop offset="0.415" stop-color="#D7FF0F"/>
+<stop offset="1" stop-color="#4F5B17"/>
+</linearGradient>
+<linearGradient id="paint1_linear_13_18" x1="6.20969e+17" y1="413.932" x2="6.20969e+17" y2="209.938" gradientUnits="userSpaceOnUse">
+<stop stop-color="#4F5B17"/>
+<stop offset="0.415" stop-color="#D7FF0F"/>
+<stop offset="1" stop-color="#4F5B17"/>
+</linearGradient>
+<linearGradient id="paint2_linear_13_18" x1="-6.20969e+17" y1="6.38688" x2="-6.20969e+17" y2="210.38" gradientUnits="userSpaceOnUse">
+<stop stop-color="#4F5B17"/>
+<stop offset="0.415" stop-color="#D7FF0F"/>
+<stop offset="1" stop-color="#4F5B17"/>
+</linearGradient>
+<linearGradient id="paint3_linear_13_18" x1="-6.20969e+17" y1="413.932" x2="-6.20969e+17" y2="209.938" gradientUnits="userSpaceOnUse">
+<stop stop-color="#4F5B17"/>
+<stop offset="0.415" stop-color="#D7FF0F"/>
+<stop offset="1" stop-color="#4F5B17"/>
+</linearGradient>
+</defs>
+</svg>

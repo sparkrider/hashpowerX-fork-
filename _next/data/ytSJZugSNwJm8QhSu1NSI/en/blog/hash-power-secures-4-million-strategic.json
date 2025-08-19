@@ -1,0 +1,83 @@
+{
+  "pageProps": {
+    "articleData": {
+      "id": 30,
+      "documentId": "reiqtqtpqluj7jf97d8j39h2",
+      "title": "HashPower AI Secures $4 Million Strategic Investment from HashKey Capital, FBG Capital, Hailstone Labs, and DePIN X Capital to Accelerate Decentralized Mining, Staking, and AI Infrastructure",
+      "description": "HashPower AI, an on-chain staking and yield protocol, announced the completion of a $4 million strategic investment round, with participation from HashKey Capital, FBG Capital, Hailstone Labs, and DePIN X Capital.",
+      "slug": "hash-power-secures-4-million-strategic-investment-from-hash-key-capital-fbg-capital-hailstone-labs-and-de-pin-x-capital-to-accelerate-decentralized-mining-staking-and-ai-infrastructure",
+      "tableOfContents": [
+        {
+          "id": "stronghashpower-secures-4-million-strategic-investment-from-hashkey-capital-fbg-capital-hailstone-labs-and-depin-x-capital-to-accelerate-decentralized-mining-staking-and-ai-infrastructurestrong",
+          "text": "<strong>HashPower AI Secures $4 Million Strategic Investment from HashKey Capital, FBG Capital, Hailstone Labs, and DePIN X Capital to Accelerate Decentralized Mining, Staking, and AI Infrastructure</strong>",
+          "level": 3,
+          "children": []
+        }
+      ],
+      "publishedDate": "2025-06-12T11:13:32.556Z",
+      "createdAt": "2025-05-30T13:22:35.593Z",
+      "updatedAt": "2025-06-12T11:13:32.453Z",
+      "publishedAt": "2025-06-12T11:13:32.529Z",
+      "locale": "en",
+      "authors": [
+        {
+          "id": 3,
+          "documentId": "tv5zhtl4xg0j25smpq1h7fpw",
+          "name": "HashPower AI",
+          "email": null,
+          "createdAt": "2025-01-27T12:17:34.854Z",
+          "updatedAt": "2025-01-27T12:17:34.854Z",
+          "publishedAt": "2025-01-27T12:17:34.844Z"
+        }
+      ],
+      "topics": [],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "id": 41,
+          "body": "![hp_image.png](https://brave-advice-345c82189d.media.strapiapp.com/hp_image_3308481415.png)\n\n### **HashPower AI Secures $4 Million Strategic Investment from HashKey Capital, FBG Capital, Hailstone Labs, and DePIN X Capital to Accelerate Decentralized Mining, Staking, and AI Infrastructure**\n\n**\\[Hong Kong, May 27, 2025\\]** – HashPower AI, an on-chain staking and yield protocol, announced the completion of a $4 million strategic investment round, with participation from HashKey Capital, FBG Capital, Hailstone Labs, and DePIN X Capital. This round will accelerate HashPower AI’s vision to expand global decentralized mining capabilities, optimize staking rewards, and build real-world digital asset and AI infrastructure through permissionless, on-chain access.\n\nThis investment builds on HashPower AI’s continued progress in ecosystem expansion and technology deployment. Previously, HashPower AI signed a $60 million Memorandum of Understanding (MOU) with Aethir, Multiple Network, XPIN Network, Planck Network, DI Foundation, Inferix, Bitcoin on Base, and Automata Network. These partners have committed to advancing ecosystem growth, joint research and development, and collaborative deployments in decentralized mining, compute, and AI infrastructure.\n\nHashPower allows users to earn mining and staking rewards from high-quality projects without owning any hardware. By bridging real-world infrastructure with DePIN + AI-powered token economic models, HashPower AI opens the door for broader participation in PoS (Proof-of-Stake) systems and direct access to tokenized on-chain compute rewards.\n\nCurrently, HashPower AI leverages its globally distributed node network and delivers staking yields and infrastructure access through an innovative, secure, and user-friendly platform. Its goal is to accelerate the intelligence and inclusiveness of decentralized finance.\n\nTo learn more about HashPower AI and its ecosystem, please visit:  \n[https://www.hashpowerx.com](https://www.hashpowerx.com)"
+        }
+      ],
+      "localizations": [
+        {
+          "id": 28,
+          "documentId": "reiqtqtpqluj7jf97d8j39h2",
+          "title": "HashPower AI 获 HashKey Capital、FBG Capital、Hailstone Labs 与 DePIN X Capital 400 万美元战略融资，加速去中心化挖矿、质押与 AI 基础设施建设",
+          "description": "2025 年 5 月 27 日，香港】一链上质押与收益协议 HashPower AI 宣布完成 400 万美元战略融资，投资方包括 HashKey Capital、FBG Capital、Hailstone Labs 与 DePIN X Capital。",
+          "slug": "hash-power-secures-4-million-strategic-investment-from-hash-key-capital-fbg-capital-hailstone-labs-and-de-pin-x-capital-to-accelerate-decentralized-mining-staking-and-ai-infrastructure",
+          "tableOfContents": [
+            {
+              "id": "stronghashpower--hashkey-capitalfbg-capitalhailstone-labs--depin-x-capital-400--ai-strong",
+              "text": "<strong>HashPower AI 获 HashKey Capital、FBG Capital、Hailstone Labs 与 DePIN X Capital 400 万美元战略融资，加速去中心化挖矿、质押与 AI 基础设施建设</strong>",
+              "level": 3,
+              "children": []
+            }
+          ],
+          "publishedDate": "2025-06-12T11:13:09.614Z",
+          "createdAt": "2025-06-12T11:11:53.325Z",
+          "updatedAt": "2025-06-12T11:13:09.456Z",
+          "publishedAt": "2025-06-12T11:13:09.541Z",
+          "locale": "zh-Hans-HK"
+        }
+      ]
+    },
+    "_nextI18Next": {
+      "initialI18nStore": { "en": { "common": { "hello": "hello" } } },
+      "initialLocale": "en",
+      "ns": ["common"],
+      "userConfig": {
+        "i18n": { "locales": ["en", "zh-HK"], "defaultLocale": "en" },
+        "localeDetection": false,
+        "localePath": "/var/task/public/locales",
+        "ns": ["common"],
+        "default": {
+          "i18n": { "locales": ["en", "zh-HK"], "defaultLocale": "en" },
+          "localeDetection": false,
+          "localePath": "/var/task/public/locales",
+          "ns": ["common"]
+        }
+      }
+    }
+  },
+  "__N_SSG": true
+}
